@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class GreetingController {
     private final GreetingService greetingService;
 
-    public GreetingController(@Qualifier("Hello") GreetingService greetingService) {
+    public GreetingController(@Qualifier("hello") GreetingService greetingService) {
         this.greetingService = greetingService;
     }
     @GetMapping("/greet/{name}")
